@@ -1,0 +1,11 @@
+V21 Clean Player DB Firebase Save Fix
+
+Upload all files in this folder to your GitHub repository root, replacing existing files.
+Then hard refresh with Ctrl + Shift + R.
+
+This patch fixes:
+- 'Property tournamentState contains an invalid nested entity.'
+by saving only:
+- playerDatabase
+- savedAt
+- schemaVersion
